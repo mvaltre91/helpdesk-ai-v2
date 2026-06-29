@@ -1,0 +1,53 @@
+{
+    "type": "Incident",
+    "categorie": "Réseau",
+    "priorite": "Moyenne",
+
+    "questions": [
+        {
+            "texte": "Quel est votre problème de connexion ?",
+            "choix": [
+                "Je n'ai plus Internet",
+                "Connexion lente",
+                "Wi-Fi indisponible",
+                "Connexion instable"
+            ]
+        },
+        {
+            "texte": "Le problème concerne-t-il uniquement votre ordinateur ?",
+            "choix": [
+                "Oui",
+                "Non",
+                "Je ne sais pas"
+            ]
+        },
+        {
+            "texte": "Avez-vous redémarré votre ordinateur ?",
+            "choix": [
+                "Oui",
+                "Non"
+            ]
+        },
+        {
+            "texte": "Le câble réseau est-il branché ou le Wi-Fi est-il connecté ?",
+            "choix": [
+                "Oui",
+                "Non",
+                "Je suis en Wi-Fi"
+            ]
+        },
+        {
+            "texte": "Le problème est-il toujours présent ?",
+            "choix": [
+                "Oui",
+                "Non"
+            ]
+        }
+    ],
+
+    "solutions": [
+        "Redémarrer l'ordinateur.",
+        "Vérifier la connexion réseau ou le Wi-Fi.",
+        "Contacter le support informatique si le problème persiste."
+    ]
+}

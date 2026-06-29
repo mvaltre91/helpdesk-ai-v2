@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpDesk AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <div class="header">
+
+        <div class="header-title">
+            🤖 HelpDesk Assistant
+        </div>
+
+        <div class="header-subtitle">
+            Assistant informatique ITIL
+        </div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            En ligne
+        </div>
+
+    </div>
+
+    <div class="chat-box" id="chat-box">
+
+        <div class="bot-message">
+
+            Bonjour 👋
+
+            <br><br>
+
+            Je suis votre assistant Help Desk.
+
+            <br>
+
+            Expliquez-moi votre problème informatique.
+
+        </div>
+
+        <!-- ========================= -->
+        <!-- Choix rapides -->
+        <!-- ========================= -->
+
+        <div class="quick-title">
+
+            💡 Incidents fréquents
+
+        </div>
+
+        <div class="quick-grid">
+
+            <div class="quick-card" data-message="Je n'ai plus Internet">
+
+                <div class="quick-icon">🌐</div>
+
+                <div class="quick-name">
+                    Internet
+                </div>
+
+                <div class="quick-desc">
+                    Connexion réseau
+                </div>
+
+            </div>
+
+            <div class="quick-card" data-message="Mon imprimante ne fonctionne plus">
+
+                <div class="quick-icon">🖨️</div>
+
+                <div class="quick-name">
+                    Imprimante
+                </div>
+
+                <div class="quick-desc">
+                    Impression
+                </div>
+
+            </div>
+
+            <div class="quick-card" data-message="J'ai un problème Outlook">
+
+                <div class="quick-icon">📧</div>
+
+                <div class="quick-name">
+                    Outlook
+                </div>
+
+                <div class="quick-desc">
+                    Messagerie
+                </div>
+
+            </div>
+
+            <div class="quick-card" data-message="Je n'arrive pas à me connecter au VPN">
+
+                <div class="quick-icon">🔒</div>
+
+                <div class="quick-name">
+                    VPN
+                </div>
+
+                <div class="quick-desc">
+                    Accès distant
+                </div>
+
+            </div>
+
+            <div class="quick-card" data-message="Mon ordinateur est lent">
+
+                <div class="quick-icon">💻</div>
+
+                <div class="quick-name">
+                    Ordinateur
+                </div>
+
+                <div class="quick-desc">
+                    Lent ou bloqué
+                </div>
+
+            </div>
+
+            <div class="quick-card" data-message="J'ai oublié mon mot de passe">
+
+                <div class="quick-icon">🔑</div>
+
+                <div class="quick-name">
+                    Mot de passe
+                </div>
+
+                <div class="quick-desc">
+                    Réinitialisation
+                </div>
+
+            </div>
+
+            <div class="quick-card" data-message="Je n'ai plus accès à un dossier">
+
+                <div class="quick-icon">📁</div>
+
+                <div class="quick-name">
+                    Dossier réseau
+                </div>
+
+                <div class="quick-desc">
+                    Accès refusé
+                </div>
+
+            </div>
+
+            <div class="quick-card" data-message="Autre problème">
+
+                <div class="quick-icon">❓</div>
+
+                <div class="quick-name">
+                    Autre
+                </div>
+
+                <div class="quick-desc">
+                    Décrire le problème
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="message"
+            placeholder="Décrivez votre problème...">
+
+        <button id="send">
+            Envoyer
+        </button>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

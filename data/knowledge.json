@@ -1,0 +1,33 @@
+{
+    "internet": {
+        "type": "Incident",
+        "categorie": "Réseau",
+        "priorite": "Moyenne",
+        "questions": [
+            "Êtes-vous connecté en Wi-Fi ou en câble Ethernet ?",
+            "Le problème concerne-t-il uniquement votre poste ?",
+            "Avez-vous redémarré votre ordinateur ?"
+        ],
+        "solution": [
+            "Vérifiez votre connexion réseau.",
+            "Redémarrez votre ordinateur.",
+            "Si le problème persiste, contactez le support."
+        ]
+    },
+
+    "imprimante": {
+        "type": "Incident",
+        "categorie": "Impression",
+        "priorite": "Faible",
+        "questions": [
+            "L'imprimante est-elle allumée ?",
+            "Voyez-vous un message d'erreur ?",
+            "L'imprimante est-elle définie par défaut ?"
+        ],
+        "solution": [
+            "Redémarrez l'imprimante.",
+            "Vérifiez les câbles ou la connexion réseau.",
+            "Réinstallez l'imprimante si nécessaire."
+        ]
+    }
+}
